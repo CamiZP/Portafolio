@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="description" content="Portafolio de Camila Zarate — periodista deportiva." />
+  <title>Camila Zarate | Periodista deportiva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#inicio">CZ</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#sobre">Sobre mí</a>
+      <a href="#notas">Notas</a>
+      <a href="#hilos">Hilos</a>
+      <a href="#videos">Videos</a>
+      <a href="#perfil-tecnico">Perfil</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero__content">
+        <p class="hero__kicker">Periodismo deportivo</p>
+        <h1 class="hero__title">Camila Zarate</h1>
+        <p class="hero__lead">
+          Coberturas, entrevistas y relatos desde el juego. Texto con rigor y mirada humana.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#notas">Ver portafolio</a>
+          <a class="btn btn--ghost" href="#contacto">Escribime</a>
+        </div>
+      </div>
+      <figure class="hero__photo" aria-label="Foto de perfil">
+        <div class="photo-frame">
+          <img
+            src="assets/foto.jpg"
+            alt="Retrato de Camila Zarate"
+            width="520"
+            height="520"
+            onerror="this.classList.add('is-hidden'); this.parentElement.classList.add('is-placeholder');"
+          />
+          <span class="photo-frame__fallback" aria-hidden="true">CZ</span>
+        </div>
+        <figcaption class="photo-caption">Camila Zarate</figcaption>
+      </figure>
+    </section>
+
+    <section id="sobre" class="section section--tint">
+      <div class="section__inner">
+        <h2 class="section__title">Sobre mí</h2>
+        <div class="about">
+          <p class="about__text lead">
+            Periodista deportiva con foco en narrativa, contexto y voces que suelen quedar fuera del titular.
+          </p>
+          <p class="about__text">
+            Podés editar este bloque en <code>index.html</code> con tu trayectoria, medios en los que trabajaste y especialidades (fútbol, básquet, género y deporte, datos, etc.).
+          </p>
+          <ul class="tags" aria-label="Especialidades">
+            <li>Cobertura en cancha</li>
+            <li>Perfiles y entrevistas</li>
+            <li>Crónicas</li>
+            <li>Redes y formato digital</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="notas" class="section">
+      <div class="section__inner section__inner--notas">
+        <h2 class="section__title">Notas periodísticas</h2>
+        <p class="section__intro">
+          Tocá una tarjeta para leer la nota completa. Desde ahí podés volver al inicio del portafolio.
+        </p>
+
+        <h3 class="notas-more-title">Mundial FIFA 2026</h3>
+        <div class="cards">
+          <a class="card card--interactive" href="nota-argentina-octavos-egipto.html">
+            <span class="card__meta">Octavos de final</span>
+            <h3 class="card__title">Argentina se reinventó, remontó por primera vez en un Mundial con Scaloni y avanzó a cuartos</h3>
+            <span class="card__excerpt">La Selección derrotó 3-2 a Egipto después de comenzar dos goles abajo. El campeón vigente volvió a demostrar carácter y mantuvo intacto el sueño del bicampeonato.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-octavos-noruega-brasil.html">
+            <span class="card__meta">Octavos de final</span>
+            <h3 class="card__title">Noruega hizo historia: eliminó a Brasil y protagonizó el mayor batacazo del Mundial</h3>
+            <span class="card__excerpt">El conjunto noruego derrotó 2-1 a Brasil con un doblete de Erling Haaland y se metió entre los ocho mejores del torneo.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-portugal-espana-octavos.html">
+            <span class="card__meta">Octavos de final</span>
+            <h3 class="card__title">España avanzó y bajó el telón de una era; el último Mundial de Cristiano terminó en octavos</h3>
+            <span class="card__excerpt">La Roja venció 1-0 a Portugal en un duelo de máxima tensión. La eliminación marcó, probablemente, la despedida mundialista de Cristiano Ronaldo.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-octavos-colombia-suiza.html">
+            <span class="card__meta">Octavos de final</span>
+            <h3 class="card__title">Suiza volvió a los cuartos de final después de 72 años y dejó a América con un solo representante</h3>
+            <span class="card__excerpt">El seleccionado europeo igualó 0-0 con Colombia y se impuso 4-3 en penales. Argentina quedó como el único equipo americano que sigue en carrera.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-octavos-francia-paraguay.html">
+            <span class="card__meta">Octavos de final</span>
+            <h3 class="card__title">Paraguay se despidió con la frente en alto ante Francia y dejó una imagen que recorrió el mundo</h3>
+            <span class="card__excerpt">La Albirroja cayó 1-0 frente al seleccionado francés en un partido parejo que se definió por un penal de Kylian Mbappé.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-paraguay-alemania-16avos.html">
+            <span class="card__meta">Dieciseisavos de final</span>
+            <h3 class="card__title">Paraguay hizo historia: eliminó a Alemania por penales y jugará los octavos de final</h3>
+            <span class="card__excerpt">La selección guaraní empató 1-1 en los 120 minutos y se impuso 4-3 desde los doce pasos. Dejó en el camino a una de las potencias más ganadoras del fútbol mundial.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-argentina-16avos-cabo-verde.html">
+            <span class="card__meta">Dieciseisavos de final</span>
+            <h3 class="card__title">Argentina sufrió más de la cuenta, pero encontró el camino en el alargue y sigue en carrera</h3>
+            <span class="card__excerpt">La Selección venció 3-2 a Cabo Verde con goles de Messi, Lisandro Martínez y Cristian Romero y avanzó a octavos.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-noruega-16avos.html">
+            <span class="card__meta">Dieciseisavos de final</span>
+            <h3 class="card__title">Noruega mostró carácter, eliminó a Costa de Marfil y enfrentará a Brasil en octavos</h3>
+            <span class="card__excerpt">El conjunto noruego venció 2-1 en un encuentro parejo y avanzó a los octavos de final del Mundial.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-francia-16avos-suecia.html">
+            <span class="card__meta">Dieciseisavos de final</span>
+            <h3 class="card__title">Francia cumplió con autoridad y ahora tendrá un cruce de alto riesgo frente a Paraguay</h3>
+            <span class="card__excerpt">El seleccionado francés derrotó 3-0 a Suecia con una actuación convincente y avanzó a los octavos de final.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-uruguay-grupos-2026.html">
+            <span class="card__meta">Fase de grupos</span>
+            <h3 class="card__title">Uruguay cerró un Mundial para el olvido y quedó eliminado en la primera fase</h3>
+            <span class="card__excerpt">La Celeste empató ante Arabia Saudita y Cabo Verde, cayó frente a España y finalizó última en el Grupo H sin acceder a los dieciseisavos de final.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-legado-noruega-mundial.html">
+            <span class="card__meta">Mundial FIFA 2026</span>
+            <h3 class="card__title">El legado noruego que hizo historia en el Mundial</h3>
+            <span class="card__excerpt">Haaland, Sørloth y Thorstvedt compartieron cancha con Noruega 32 años después de que sus padres defendieran la misma camiseta en Estados Unidos 1994.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+        </div>
+
+        <h3 class="notas-more-title">Más notas</h3>
+        <div class="cards cards--duo">
+          <a class="card card--interactive" href="nota-apertura-2026.html">
+            <span class="card__meta">Torneo Apertura 2026</span>
+            <h3 class="card__title">Yael Falcón Pérez, el elegido para dirigir la final entre Belgrano y River</h3>
+            <span class="card__excerpt">La AFA confirmó al árbitro principal para la definición del campeonato, que se jugará este domingo desde las 15:30 en el Mario Alberto Kempes de Córdoba.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+          <a class="card card--interactive" href="nota-river-sudamericana.html">
+            <span class="card__meta">Copa Sudamericana</span>
+            <h3 class="card__title">Tras 11 años de ausencia, River vuelve a jugar en la copa este miércoles 8 contra Blooming</h3>
+            <span class="card__excerpt">El millonario vuelve a la Sudamericana, una copa que no juega desde 2015, y arranca un recorrido que despierta ilusión.</span>
+            <span class="card__cta">Leer más →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="hilos" class="section section--tint">
+      <div class="section__inner">
+        <h2 class="section__title">Hilos en X (Twitter)</h2>
+        <p class="section__intro">
+          Coberturas en vivo y análisis en hilo. Los enlaces abren el tuit en X en una pestaña nueva.
+        </p>
+        <div class="cards cards--hilos">
+          <article class="card">
+            <span class="card__meta">Mundial FIFA 2026</span>
+            <h3 class="card__title">Cambios de último minuto para la tanda de penales</h3>
+            <p class="card__excerpt">
+              En este Mundial 2026 hubo entrenadores que hicieron cambios a último minuto con un solo propósito: que participen en la tanda de penales. Te voy contando uno por uno, desde los 16avos hasta los octavos 👇🏻🧵
+            </p>
+            <a class="card__link" href="https://x.com/CamilaZara29028/status/2074856941830975650" rel="noopener noreferrer">Abrir en X →</a>
+          </article>
+          <article class="card">
+            <span class="card__meta">UN PIQUE</span>
+            <h3 class="card__title">Hoy en &quot;UN PIQUE&quot; 🎾🥎</h3>
+            <p class="card__excerpt">
+              Día cargado en el ATP 500 y lo analizamos en vivo. Unite! Repasamos a los argentinos que jugaron hoy, los que juegan mañana y sensaciones de cara a Roland Garros.
+            </p>
+            <a class="card__link" href="https://x.com/i/status/2044193856753672507" rel="noopener noreferrer">Abrir en X →</a>
+          </article>
+          <article class="card">
+            <span class="card__meta">Sudamericana</span>
+            <h3 class="card__title">
+              Me sumo con el partido ya en marcha: Racing le gana 2-1 a Independiente Petrolero al cierre del 1T en su debut por Sudamericana.
+            </h3>
+            <p class="card__excerpt">
+              Gol de Sosa, gol de Martirena y descuento de El Inde de penal sobre el final.
+            </p>
+            <a class="card__link" href="https://x.com/i/status/2041656807915913283" rel="noopener noreferrer">Abrir en X →</a>
+          </article>
+          <article class="card">
+            <span class="card__meta">Copa Libertadores</span>
+            <h3 class="card__title">🚨 HOY JUEGA LANÚS</h3>
+            <p class="card__excerpt">
+              El Granate visita a Liga de Quito por la Fecha 5 de la fase de grupos, en un partido clave para seguir con vida. Hilo con la previa y el minuto a minuto.
+            </p>
+            <a class="card__link" href="https://x.com/i/status/2057232259665596550" rel="noopener noreferrer">Abrir en X →</a>
+          </article>
+          <article class="card">
+            <span class="card__meta">Copa Sudamericana</span>
+            <h3 class="card__title">🔥 NOCHE DE COPA EN EL MONUMENTAL</h3>
+            <p class="card__excerpt">
+              River va por un triunfo clave ante RB Bragantino para quedar bien parado en el grupo y acercarse a la próxima fase. Previa y minuto a minuto en hilo.
+            </p>
+            <a class="card__link" href="https://x.com/i/status/2057233705089855506" rel="noopener noreferrer">Abrir en X →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos" class="section">
+      <div class="section__inner section__inner--wide">
+        <h2 class="section__title">Videos</h2>
+        <p class="section__intro">
+          YouTube y reels de Instagram embebidos. Si un embed no carga, usá el enlace a la plataforma.
+        </p>
+        <h3 class="video-subtitle">YouTube</h3>
+        <div id="youtube-holder" class="youtube-holder">
+          <div class="youtube-iframe-wrap video-embed video-embed--featured" role="region" aria-label="Video en YouTube (embebido)">
+            <iframe
+              id="youtube-embed-portfolio"
+              src="https://www.youtube.com/embed/woQTUPIlwXg?rel=0&amp;modestbranding=1&amp;playsinline=1"
+              title="Video — Camila Zarate"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+          <a
+            class="youtube-launch"
+            href="https://www.youtube.com/watch?v=woQTUPIlwXg"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ver el video en YouTube (se abre en una nueva pestaña)"
+          >
+            <img
+              class="youtube-launch__thumb"
+              src="https://img.youtube.com/vi/woQTUPIlwXg/maxresdefault.jpg"
+              alt=""
+              width="1280"
+              height="720"
+              loading="lazy"
+              decoding="async"
+              onerror="this.onerror=null;this.src='https://img.youtube.com/vi/woQTUPIlwXg/hqdefault.jpg';"
+            />
+            <span class="youtube-launch__veil" aria-hidden="true"></span>
+            <span class="youtube-launch__play" aria-hidden="true"></span>
+            <span class="youtube-launch__label">Reproducir en YouTube</span>
+          </a>
+        </div>
+        <p class="video-youtube-fallback">
+          <a href="https://www.youtube.com/watch?v=woQTUPIlwXg" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a>
+          si el reproductor embebido no carga.
+        </p>
+        <h3 class="video-subtitle">Publicaciones en Instagram</h3>
+        <p class="instagram-reels-note">
+          Reels y publicaciones de Instagram embebidas. Si un embed no carga, usá el enlace de cada una.
+        </p>
+        <div class="instagram-reels">
+          <article class="instagram-reel-card" data-ig-path="p/DZ8nEMZJ09k">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/DZ8nEMZJ09k/embed"
+                title="Publicación de Instagram 1"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/DZ8nEMZJ09k/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/DZ8nxgYpjKU">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/DZ8nxgYpjKU/embed"
+                title="Publicación de Instagram 2"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/DZ8nxgYpjKU/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="reel/DYN1DWRJLn6">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/reel/DYN1DWRJLn6/embed"
+                title="Reel de Instagram 1"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/reel/DYN1DWRJLn6/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="reel/DYSqii3pB9S">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/reel/DYSqii3pB9S/embed"
+                title="Reel de Instagram 2"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/reel/DYSqii3pB9S/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="reel/DYitFb7NVU8">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/reel/DYitFb7NVU8/embed"
+                title="Reel de Instagram 3"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/reel/DYitFb7NVU8/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="perfil-tecnico" class="section section--tint">
+      <div class="section__inner section__inner--wide">
+        <h2 class="section__title">Perfil técnico</h2>
+        <p class="section__intro">Formación y stack de trabajo; lo demás podés ajustarlo en <code>index.html</code>.</p>
+        <dl class="tech-specs">
+          <div class="tech-specs__block">
+            <dt>Formación</dt>
+            <dd>Licenciatura en Comunicación Social — orientación periodística (completá institución y año).</dd>
+          </div>
+          <div class="tech-specs__block">
+            <dt>Especialización</dt>
+            <dd>Periodismo deportivo; cobertura en vivo; entrevistas y perfiles.</dd>
+          </div>
+          <div class="tech-specs__block tech-specs__block--span-2">
+            <dt>Herramientas</dt>
+            <dd>
+              <ul class="tech-list">
+                <li>Google Docs + Word</li>
+                <li>Excel / Sheets</li>
+                <li>Google Search avanzado + Trends</li>
+                <li>Canva</li>
+                <li>CapCut</li>
+                <li>Paquete Adobe</li>
+                <li>Manejo profesional de redes</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="tech-specs__block">
+            <dt>Idiomas</dt>
+            <dd>Español (nativo). Inglés (indicá nivel: B2, C1, etc.).</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section--dark">
+      <div class="section__inner section__inner--narrow">
+        <h2 class="section__title section__title--light">Contacto</h2>
+        <p class="contact__text">
+          <a href="mailto:camila23zarate@gmail.com">camila23zarate@gmail.com</a>
+        </p>
+        <p class="contact__text contact__text--phone">
+          <a href="tel:+5491144277111">11&nbsp;4427-7111</a>
+          ·
+          <a href="https://wa.me/5491144277111" rel="noopener noreferrer">WhatsApp</a>
+        </p>
+        <ul class="social" aria-label="Redes sociales">
+          <li><a href="https://x.com/CamilaZara29028" rel="noopener noreferrer">Twitter / X</a></li>
+          <li>
+            <a href="https://www.instagram.com/camizzarate_?igsh=MTVta3h2cDYwa2F0eg==" rel="noopener noreferrer">Instagram</a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/camila-zarate-3a272023a?utm_source=share_via&utm_content=profile&utm_medium=member_android" rel="noopener noreferrer">LinkedIn</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Camila Zarate</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    (function () {
+      var holder = document.getElementById("youtube-holder");
+      var iframe = document.getElementById("youtube-embed-portfolio");
+      if (holder && location.protocol === "file:") {
+        holder.classList.add("youtube-holder--file");
+      }
+      if (iframe && iframe.src) {
+        var o = window.location.origin;
+        if (o && o !== "null" && !String(o).startsWith("file")) {
+          try {
+            var u = new URL(iframe.src);
+            u.searchParams.set("origin", o);
+            iframe.src = u.toString();
+          } catch (e) {}
+        }
+      }
+    })();
+
+    (function () {
+      var POLL_MS = 15 * 60 * 1000;
+      var FALLBACK_REFRESH_MS = 30 * 60 * 1000;
+      var reels = [];
+      var lastPoll = 0;
+
+      document.querySelectorAll(".instagram-reel-card[data-ig-path]").forEach(function (card) {
+        var iframe = card.querySelector("iframe");
+        var igPath = card.getAttribute("data-ig-path");
+        if (iframe && igPath) reels.push({ igPath: igPath, iframe: iframe });
+      });
+
+      function parseLikes(text) {
+        var match = text.match(/(\d[\d,.]*)\s*(?:likes|Me gusta)/i);
+        if (!match) return null;
+        return parseInt(String(match[1]).replace(/\./g, "").replace(/,/g, ""), 10);
+      }
+
+      function refreshIframe(iframe) {
+        var base = iframe.src.split("?")[0];
+        iframe.src = base + "?_=" + Date.now();
+      }
+
+      function refreshAll() {
+        reels.forEach(function (item) {
+          refreshIframe(item.iframe);
+        });
+      }
+
+      function fetchLikes(igPath) {
+        var embedUrl = "https://www.instagram.com/" + igPath + "/embed/";
+        return fetch("https://r.jina.ai/" + embedUrl, { headers: { Accept: "text/plain" } })
+          .then(function (r) {
+            return r.ok ? r.text() : Promise.reject(new Error("fetch"));
+          })
+          .then(parseLikes);
+      }
+
+      function pollLikes(forceRefresh) {
+        var now = Date.now();
+        if (!forceRefresh && now - lastPoll < 60000) return;
+        lastPoll = now;
+
+        reels.forEach(function (item) {
+          fetchLikes(item.igPath)
+            .then(function (count) {
+              if (count == null || isNaN(count)) return;
+              if (item.lastCount !== undefined && item.lastCount !== count) {
+                refreshIframe(item.iframe);
+              }
+              item.lastCount = count;
+            })
+            .catch(function () {});
+        });
+      }
+
+      pollLikes(true);
+      setInterval(function () {
+        pollLikes(true);
+      }, POLL_MS);
+      setInterval(refreshAll, FALLBACK_REFRESH_MS);
+      document.addEventListener("visibilitychange", function () {
+        if (document.visibilityState === "visible") pollLikes(true);
+      });
+    })();
+
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      var h = a.getAttribute("href");
+      if (!h || (!h.startsWith("https://") && !h.startsWith("http://"))) return;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: portafolio-camila-zarate
+    runtime: static
+    buildCommand: echo "Sitio estático — sin build"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=3600

@@ -301,6 +301,10 @@ FakesAssemblies/
 .ntvs_analysis.dat
 node_modules/
 
+# Archivos locales no usados en el sitio
+assets/reel.mp4
+WhatsApp*
+
 # Visual Studio 6 build log
 *.plg
 
