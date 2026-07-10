@@ -229,7 +229,7 @@ def render_page(item: dict, prev_item, next_item, related: list) -> str:
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="description" content="{desc}" />
   <title>{title} | Camila Zarate</title>
@@ -314,7 +314,12 @@ def render_page(item: dict, prev_item, next_item, related: list) -> str:
   </main>
 
   <footer class="site-footer site-footer--article">
-    <p>© <span id="year"></span> Camila Zarate · Periodismo deportivo</p>
+    <div class="site-footer__inner">
+      <a class="site-footer__link" href="index.html#contacto">¿Hablamos? →</a>
+      <div class="site-footer__bottom">
+        <p>© <span id="year"></span> Camila Zarate · Periodismo deportivo</p>
+      </div>
+    </div>
   </footer>
 
   <script src="js/article.js"></script>
