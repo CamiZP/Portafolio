@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+  <div class="read-progress read-progress--site" aria-hidden="true"><span class="read-progress__bar"></span></div>
   <div class="grain" aria-hidden="true"></div>
 
   <header class="site-header">
@@ -40,23 +42,25 @@
   <main id="inicio">
     <section class="hero">
       <div class="hero__content">
-        <p class="hero__kicker">Periodismo deportivo</p>
-        <h1 class="hero__title">Camila Zarate</h1>
-        <p class="hero__lead">
+        <p class="hero__kicker hero__reveal" style="--reveal-delay: 0ms">Periodismo deportivo</p>
+        <h1 class="hero__title hero__reveal" style="--reveal-delay: 80ms">Camila Zarate</h1>
+        <p class="hero__lead hero__reveal" style="--reveal-delay: 160ms">
           Coberturas, entrevistas y relatos desde el juego. Texto con rigor y mirada humana.
         </p>
-        <div class="hero__actions">
+        <div class="hero__actions hero__reveal" style="--reveal-delay: 240ms">
           <a class="btn btn--primary" href="#notas">Ver portafolio</a>
           <a class="btn btn--ghost" href="#contacto">Escribime</a>
         </div>
       </div>
-      <figure class="hero__photo" aria-label="Foto de perfil">
+      <figure class="hero__photo hero__photo--reveal" aria-label="Foto de perfil">
         <div class="photo-frame">
           <img
             src="assets/foto.jpg"
             alt="Retrato de Camila Zarate"
             width="520"
             height="520"
+            fetchpriority="high"
+            decoding="async"
             onerror="this.classList.add('is-hidden'); this.parentElement.classList.add('is-placeholder');"
           />
           <span class="photo-frame__fallback" aria-hidden="true">CZ</span>
@@ -65,27 +69,51 @@
       </figure>
     </section>
 
-    <section id="sobre" class="section section--tint">
-      <div class="section__inner">
+    <section id="sobre" class="section section--tint" data-reveal>
+      <div class="section__inner section__inner--about">
         <h2 class="section__title">Sobre mí</h2>
         <div class="about">
-          <p class="about__text lead">
-            Periodista deportiva con foco en narrativa, contexto y voces que suelen quedar fuera del titular.
-          </p>
-          <p class="about__text">
-            Podés editar este bloque en <code>index.html</code> con tu trayectoria, medios en los que trabajaste y especialidades (fútbol, básquet, género y deporte, datos, etc.).
-          </p>
-          <ul class="tags" aria-label="Especialidades">
-            <li>Cobertura en cancha</li>
-            <li>Perfiles y entrevistas</li>
-            <li>Crónicas</li>
-            <li>Redes y formato digital</li>
-          </ul>
+          <div class="about__copy">
+            <p class="about__text lead">
+              Periodista deportiva con foco en narrativa, contexto y voces que suelen quedar fuera del titular.
+            </p>
+            <p class="about__text">
+              Empecé a escribir sobre deporte porque me fascinaba lo que pasa cuando el reloj se detiene: el gesto,
+              la duda, la gente que espera en la platea. Aprendí que el mejor texto no es el más ruidoso, sino el
+              que entiende el contexto — quién estaba ahí y qué se jugaba más allá del resultado.
+            </p>
+            <p class="about__text">
+              Hoy cubro partidos, armo perfiles y cuento historias desde la cancha y desde las redes. Me interesa
+              el fútbol, sí, pero sobre todo las historias que no entran en un highlight: el cuerpo técnico, la
+              tribuna, el silencio después de un gol.
+            </p>
+            <p class="about__text about__text--closing">
+              Si este portafolio sirve para algo, que sea para mostrar cómo trabajo: con rigor, con mirada humana,
+              y con la convicción de que el deporte se merece periodismo de calidad.
+            </p>
+            <ul class="tags" aria-label="Especialidades">
+              <li>Cobertura en cancha</li>
+              <li>Perfiles y entrevistas</li>
+              <li>Crónicas</li>
+              <li>Redes y formato digital</li>
+            </ul>
+          </div>
+          <figure class="about__figure">
+            <img
+              src="assets/articles/hero-crowd.jpg"
+              alt="Tribunas de un estadio durante un partido"
+              width="640"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>Desde la tribuna hacia la historia</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section id="notas" class="section">
+    <section id="notas" class="section" data-reveal>
       <div class="section__inner section__inner--notas">
         <h2 class="section__title">Notas periodísticas</h2>
         <p class="section__intro">
@@ -93,94 +121,159 @@
         </p>
 
         <h3 class="notas-more-title">Mundial FIFA 2026</h3>
-        <div class="cards">
-          <a class="card card--interactive" href="nota-argentina-octavos-egipto.html">
-            <span class="card__meta">Octavos de final</span>
-            <h3 class="card__title">Argentina se reinventó, remontó por primera vez en un Mundial con Scaloni y avanzó a cuartos</h3>
-            <span class="card__excerpt">La Selección derrotó 3-2 a Egipto después de comenzar dos goles abajo. El campeón vigente volvió a demostrar carácter y mantuvo intacto el sueño del bicampeonato.</span>
-            <span class="card__cta">Leer más →</span>
+        <div class="cards" data-reveal>
+          <a class="card card--interactive card--media" href="nota-argentina-octavos-egipto.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-argentina.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Octavos de final</span>
+              <h3 class="card__title">Argentina se reinventó, remontó por primera vez en un Mundial con Scaloni y avanzó a cuartos</h3>
+              <span class="card__excerpt">La Selección derrotó 3-2 a Egipto después de comenzar dos goles abajo. El campeón vigente volvió a demostrar carácter y mantuvo intacto el sueño del bicampeonato.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-octavos-noruega-brasil.html">
-            <span class="card__meta">Octavos de final</span>
-            <h3 class="card__title">Noruega hizo historia: eliminó a Brasil y protagonizó el mayor batacazo del Mundial</h3>
-            <span class="card__excerpt">El conjunto noruego derrotó 2-1 a Brasil con un doblete de Erling Haaland y se metió entre los ocho mejores del torneo.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-octavos-noruega-brasil.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-celebration.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Octavos de final</span>
+              <h3 class="card__title">Noruega hizo historia: eliminó a Brasil y protagonizó el mayor batacazo del Mundial</h3>
+              <span class="card__excerpt">El conjunto noruego derrotó 2-1 a Brasil con un doblete de Erling Haaland y se metió entre los ocho mejores del torneo.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-portugal-espana-octavos.html">
-            <span class="card__meta">Octavos de final</span>
-            <h3 class="card__title">España avanzó y bajó el telón de una era; el último Mundial de Cristiano terminó en octavos</h3>
-            <span class="card__excerpt">La Roja venció 1-0 a Portugal en un duelo de máxima tensión. La eliminación marcó, probablemente, la despedida mundialista de Cristiano Ronaldo.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-portugal-espana-octavos.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-action.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Octavos de final</span>
+              <h3 class="card__title">España avanzó y bajó el telón de una era; el último Mundial de Cristiano terminó en octavos</h3>
+              <span class="card__excerpt">La Roja venció 1-0 a Portugal en un duelo de máxima tensión. La eliminación marcó, probablemente, la despedida mundialista de Cristiano Ronaldo.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-octavos-colombia-suiza.html">
-            <span class="card__meta">Octavos de final</span>
-            <h3 class="card__title">Suiza volvió a los cuartos de final después de 72 años y dejó a América con un solo representante</h3>
-            <span class="card__excerpt">El seleccionado europeo igualó 0-0 con Colombia y se impuso 4-3 en penales. Argentina quedó como el único equipo americano que sigue en carrera.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-octavos-colombia-suiza.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-night.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Octavos de final</span>
+              <h3 class="card__title">Suiza volvió a los cuartos de final después de 72 años y dejó a América con un solo representante</h3>
+              <span class="card__excerpt">El seleccionado europeo igualó 0-0 con Colombia y se impuso 4-3 en penales. Argentina quedó como el único equipo americano que sigue en carrera.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-octavos-francia-paraguay.html">
-            <span class="card__meta">Octavos de final</span>
-            <h3 class="card__title">Paraguay se despidió con la frente en alto ante Francia y dejó una imagen que recorrió el mundo</h3>
-            <span class="card__excerpt">La Albirroja cayó 1-0 frente al seleccionado francés en un partido parejo que se definió por un penal de Kylian Mbappé.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-octavos-francia-paraguay.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-crowd.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Octavos de final</span>
+              <h3 class="card__title">Paraguay se despidió con la frente en alto ante Francia y dejó una imagen que recorrió el mundo</h3>
+              <span class="card__excerpt">La Albirroja cayó 1-0 frente al seleccionado francés en un partido parejo que se definió por un penal de Kylian Mbappé.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-paraguay-alemania-16avos.html">
-            <span class="card__meta">Dieciseisavos de final</span>
-            <h3 class="card__title">Paraguay hizo historia: eliminó a Alemania por penales y jugará los octavos de final</h3>
-            <span class="card__excerpt">La selección guaraní empató 1-1 en los 120 minutos y se impuso 4-3 desde los doce pasos. Dejó en el camino a una de las potencias más ganadoras del fútbol mundial.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-paraguay-alemania-16avos.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-night.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Dieciseisavos de final</span>
+              <h3 class="card__title">Paraguay hizo historia: eliminó a Alemania por penales y jugará los octavos de final</h3>
+              <span class="card__excerpt">La selección guaraní empató 1-1 en los 120 minutos y se impuso 4-3 desde los doce pasos. Dejó en el camino a una de las potencias más ganadoras del fútbol mundial.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-argentina-16avos-cabo-verde.html">
-            <span class="card__meta">Dieciseisavos de final</span>
-            <h3 class="card__title">Argentina sufrió más de la cuenta, pero encontró el camino en el alargue y sigue en carrera</h3>
-            <span class="card__excerpt">La Selección venció 3-2 a Cabo Verde con goles de Messi, Lisandro Martínez y Cristian Romero y avanzó a octavos.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-argentina-16avos-cabo-verde.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-argentina.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Dieciseisavos de final</span>
+              <h3 class="card__title">Argentina sufrió más de la cuenta, pero encontró el camino en el alargue y sigue en carrera</h3>
+              <span class="card__excerpt">La Selección venció 3-2 a Cabo Verde con goles de Messi, Lisandro Martínez y Cristian Romero y avanzó a octavos.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-noruega-16avos.html">
-            <span class="card__meta">Dieciseisavos de final</span>
-            <h3 class="card__title">Noruega mostró carácter, eliminó a Costa de Marfil y enfrentará a Brasil en octavos</h3>
-            <span class="card__excerpt">El conjunto noruego venció 2-1 en un encuentro parejo y avanzó a los octavos de final del Mundial.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-noruega-16avos.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-celebration.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Dieciseisavos de final</span>
+              <h3 class="card__title">Noruega mostró carácter, eliminó a Costa de Marfil y enfrentará a Brasil en octavos</h3>
+              <span class="card__excerpt">El conjunto noruego venció 2-1 en un encuentro parejo y avanzó a los octavos de final del Mundial.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-francia-16avos-suecia.html">
-            <span class="card__meta">Dieciseisavos de final</span>
-            <h3 class="card__title">Francia cumplió con autoridad y ahora tendrá un cruce de alto riesgo frente a Paraguay</h3>
-            <span class="card__excerpt">El seleccionado francés derrotó 3-0 a Suecia con una actuación convincente y avanzó a los octavos de final.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-francia-16avos-suecia.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-action.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Dieciseisavos de final</span>
+              <h3 class="card__title">Francia cumplió con autoridad y ahora tendrá un cruce de alto riesgo frente a Paraguay</h3>
+              <span class="card__excerpt">El seleccionado francés derrotó 3-0 a Suecia con una actuación convincente y avanzó a los octavos de final.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-uruguay-grupos-2026.html">
-            <span class="card__meta">Fase de grupos</span>
-            <h3 class="card__title">Uruguay cerró un Mundial para el olvido y quedó eliminado en la primera fase</h3>
-            <span class="card__excerpt">La Celeste empató ante Arabia Saudita y Cabo Verde, cayó frente a España y finalizó última en el Grupo H sin acceder a los dieciseisavos de final.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-uruguay-grupos-2026.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-crowd.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Fase de grupos</span>
+              <h3 class="card__title">Uruguay cerró un Mundial para el olvido y quedó eliminado en la primera fase</h3>
+              <span class="card__excerpt">La Celeste empató ante Arabia Saudita y Cabo Verde, cayó frente a España y finalizó última en el Grupo H sin acceder a los dieciseisavos de final.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-legado-noruega-mundial.html">
-            <span class="card__meta">Mundial FIFA 2026</span>
-            <h3 class="card__title">El legado noruego que hizo historia en el Mundial</h3>
-            <span class="card__excerpt">Haaland, Sørloth y Thorstvedt compartieron cancha con Noruega 32 años después de que sus padres defendieran la misma camiseta en Estados Unidos 1994.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-legado-noruega-mundial.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-mundial.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Mundial FIFA 2026</span>
+              <h3 class="card__title">El legado noruego que hizo historia en el Mundial</h3>
+              <span class="card__excerpt">Haaland, Sørloth y Thorstvedt compartieron cancha con Noruega 32 años después de que sus padres defendieran la misma camiseta en Estados Unidos 1994.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
         </div>
 
         <h3 class="notas-more-title">Más notas</h3>
-        <div class="cards cards--duo">
-          <a class="card card--interactive" href="nota-apertura-2026.html">
-            <span class="card__meta">Torneo Apertura 2026</span>
-            <h3 class="card__title">Yael Falcón Pérez, el elegido para dirigir la final entre Belgrano y River</h3>
-            <span class="card__excerpt">La AFA confirmó al árbitro principal para la definición del campeonato, que se jugará este domingo desde las 15:30 en el Mario Alberto Kempes de Córdoba.</span>
-            <span class="card__cta">Leer más →</span>
+        <div class="cards cards--duo" data-reveal>
+          <a class="card card--interactive card--media" href="nota-apertura-2026.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-local.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Torneo Apertura 2026</span>
+              <h3 class="card__title">Yael Falcón Pérez, el elegido para dirigir la final entre Belgrano y River</h3>
+              <span class="card__excerpt">La AFA confirmó al árbitro principal para la definición del campeonato, que se jugará este domingo desde las 15:30 en el Mario Alberto Kempes de Córdoba.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
-          <a class="card card--interactive" href="nota-river-sudamericana.html">
-            <span class="card__meta">Copa Sudamericana</span>
-            <h3 class="card__title">Tras 11 años de ausencia, River vuelve a jugar en la copa este miércoles 8 contra Blooming</h3>
-            <span class="card__excerpt">El millonario vuelve a la Sudamericana, una copa que no juega desde 2015, y arranca un recorrido que despierta ilusión.</span>
-            <span class="card__cta">Leer más →</span>
+          <a class="card card--interactive card--media" href="nota-river-sudamericana.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-river.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Copa Sudamericana</span>
+              <h3 class="card__title">Tras 11 años de ausencia, River vuelve a jugar en la copa este miércoles 8 contra Blooming</h3>
+              <span class="card__excerpt">El millonario vuelve a la Sudamericana, una copa que no juega desde 2015, y arranca un recorrido que despierta ilusión.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
           </a>
         </div>
       </div>
     </section>
 
-    <section id="hilos" class="section section--tint">
+    <section id="hilos" class="section section--tint" data-reveal>
       <div class="section__inner">
         <h2 class="section__title">Hilos en X (Twitter)</h2>
         <p class="section__intro">
@@ -233,7 +326,7 @@
       </div>
     </section>
 
-    <section id="videos" class="section">
+    <section id="videos" class="section" data-reveal>
       <div class="section__inner section__inner--wide">
         <h2 class="section__title">Videos</h2>
         <p class="section__intro">
@@ -338,7 +431,7 @@
       </div>
     </section>
 
-    <section id="perfil-tecnico" class="section section--tint">
+    <section id="perfil-tecnico" class="section section--tint" data-reveal>
       <div class="section__inner section__inner--wide">
         <h2 class="section__title">Perfil técnico</h2>
         <p class="section__intro">Formación y stack de trabajo; lo demás podés ajustarlo en <code>index.html</code>.</p>
@@ -374,24 +467,27 @@
     </section>
   </main>
 
-  <footer class="site-footer site-footer--main" id="contacto">
+  <footer class="site-footer site-footer--main" id="contacto" data-reveal>
     <div class="site-footer__inner">
       <div class="site-footer__cta">
         <p class="site-footer__kicker">Contacto</p>
         <h2 class="site-footer__title">¿Hablamos?</h2>
         <p class="site-footer__lead">
-          Si tenés una propuesta editorial, una cobertura o querés charlar de periodismo deportivo, escribime.
+          Detrás de cada partido hay una historia. Si tenés una propuesta editorial, una cobertura,
+          o simplemente querés charlar de periodismo deportivo — escribime.
         </p>
-        <div class="site-footer__actions">
-          <a class="site-footer__btn site-footer__btn--primary" href="mailto:camila23zarate@gmail.com">
-            camila23zarate@gmail.com
+        <div class="site-footer__contact">
+          <a class="site-footer__contact-item" href="mailto:camila23zarate@gmail.com">
+            <span class="site-footer__contact-label">Email</span>
+            <span class="site-footer__contact-value">camila23zarate@gmail.com</span>
           </a>
           <a
-            class="site-footer__btn site-footer__btn--ghost"
+            class="site-footer__contact-item"
             href="https://wa.me/5491144277111"
             rel="noopener noreferrer"
           >
-            WhatsApp · 11 4427-7111
+            <span class="site-footer__contact-label">WhatsApp</span>
+            <span class="site-footer__contact-value">11 4427-7111</span>
           </a>
         </div>
         <ul class="site-footer__social" aria-label="Redes sociales">
@@ -429,12 +525,14 @@
         </ul>
       </div>
       <div class="site-footer__bottom">
+        <p class="site-footer__human">Hecho con cuidado, como cada nota.</p>
         <p>© <span id="year"></span> Camila Zarate · Periodismo deportivo</p>
       </div>
     </div>
   </footer>
 
   <script src="js/nav.js"></script>
+  <script src="js/motion.js"></script>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
 

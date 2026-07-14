@@ -266,6 +266,19 @@ def render_page(item: dict, prev_item, next_item, related: list) -> str:
             <p class="article-hero__author-name">Camila Zarate</p>
             <p class="article-hero__author-role">Periodista deportiva</p>
           </div>
+          <div
+            class="article-share"
+            data-share
+            data-share-title="{html.escape(item['headline'])}"
+            data-share-url=""
+            aria-label="Compartir artículo"
+          >
+            <span class="article-share__label">Compartir</span>
+            <button type="button" class="article-share__btn" data-share-native>Compartir</button>
+            <a class="article-share__btn" data-share-x href="#" rel="noopener noreferrer">X</a>
+            <a class="article-share__btn" data-share-wa href="#" rel="noopener noreferrer">WhatsApp</a>
+            <button type="button" class="article-share__btn" data-share-copy>Copiar enlace</button>
+          </div>
         </header>
 
         <figure class="article-hero__media article-prose__fade">
@@ -317,6 +330,7 @@ def render_page(item: dict, prev_item, next_item, related: list) -> str:
     <div class="site-footer__inner">
       <a class="site-footer__link" href="index.html#contacto">¿Hablamos? →</a>
       <div class="site-footer__bottom">
+        <p class="site-footer__human">Hecho con cuidado, como cada nota.</p>
         <p>© <span id="year"></span> Camila Zarate · Periodismo deportivo</p>
       </div>
     </div>
