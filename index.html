@@ -6,6 +6,9 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="description" content="Portafolio de Camila Zarate — periodista deportiva." />
   <title>Camila Zarate | Periodista deportiva</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -30,11 +33,10 @@
       <span class="nav-toggle__bar" aria-hidden="true"></span>
     </button>
     <nav class="nav" id="site-nav" aria-label="Principal">
-      <a href="#sobre">Sobre mí</a>
+      <a href="#perfil-tecnico">Perfil</a>
       <a href="#notas">Notas</a>
       <a href="#hilos">Hilos</a>
       <a href="#videos">Videos</a>
-      <a href="#perfil-tecnico">Perfil</a>
       <a href="#contacto">Contacto</a>
     </nav>
   </header>
@@ -45,7 +47,7 @@
         <p class="hero__kicker hero__reveal" style="--reveal-delay: 0ms">Periodismo deportivo</p>
         <h1 class="hero__title hero__reveal" style="--reveal-delay: 80ms">Camila Zarate</h1>
         <p class="hero__lead hero__reveal" style="--reveal-delay: 160ms">
-          Coberturas, entrevistas y relatos desde el juego. Texto con rigor y mirada humana.
+          Coberturas, entrevistas y relatos desde el juego.
         </p>
         <div class="hero__actions hero__reveal" style="--reveal-delay: 240ms">
           <a class="btn btn--primary" href="#notas">Ver portafolio</a>
@@ -69,47 +71,37 @@
       </figure>
     </section>
 
-    <section id="sobre" class="section section--tint" data-reveal>
-      <div class="section__inner section__inner--about">
-        <h2 class="section__title">Sobre mí</h2>
-        <div class="about">
-          <div class="about__copy">
-            <p class="about__text lead">
-              Periodista deportiva con foco en narrativa, contexto y voces que suelen quedar fuera del titular.
-            </p>
-            <p class="about__text">
-              Empecé a escribir sobre deporte porque me fascinaba lo que pasa cuando el reloj se detiene: el gesto,
-              la duda, la gente que espera en la platea. Aprendí que el mejor texto no es el más ruidoso, sino el
-              que entiende el contexto — quién estaba ahí y qué se jugaba más allá del resultado.
-            </p>
-            <p class="about__text">
-              Hoy cubro partidos, armo perfiles y cuento historias desde la cancha y desde las redes. Me interesa
-              el fútbol, sí, pero sobre todo las historias que no entran en un highlight: el cuerpo técnico, la
-              tribuna, el silencio después de un gol.
-            </p>
-            <p class="about__text about__text--closing">
-              Si este portafolio sirve para algo, que sea para mostrar cómo trabajo: con rigor, con mirada humana,
-              y con la convicción de que el deporte se merece periodismo de calidad.
-            </p>
-            <ul class="tags" aria-label="Especialidades">
-              <li>Cobertura en cancha</li>
-              <li>Perfiles y entrevistas</li>
-              <li>Crónicas</li>
-              <li>Redes y formato digital</li>
-            </ul>
+    <section id="perfil-tecnico" class="section section--tint" data-reveal>
+      <div class="section__inner section__inner--wide">
+        <h2 class="section__title">Perfil técnico</h2>
+        <dl class="tech-specs">
+          <div class="tech-specs__block">
+            <dt>Formación</dt>
+            <dd>Tecnicatura Universitaria en Periodismo Deportivo — Universidad Abierta Interamericana. Cursando el tercer año.</dd>
           </div>
-          <figure class="about__figure">
-            <img
-              src="assets/articles/hero-crowd.jpg"
-              alt="Tribunas de un estadio durante un partido"
-              width="640"
-              height="800"
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption>Desde la tribuna hacia la historia</figcaption>
-          </figure>
-        </div>
+          <div class="tech-specs__block">
+            <dt>Especialización</dt>
+            <dd>Periodismo deportivo; cobertura en vivo; entrevistas y perfiles.</dd>
+          </div>
+          <div class="tech-specs__block tech-specs__block--span-2">
+            <dt>Herramientas</dt>
+            <dd>
+              <ul class="tech-list">
+                <li>Google Docs + Word</li>
+                <li>Excel / Sheets</li>
+                <li>Google Search avanzado + Trends</li>
+                <li>Canva</li>
+                <li>CapCut</li>
+                <li>Paquete Adobe</li>
+                <li>Manejo profesional de redes</li>
+              </ul>
+            </dd>
+          </div>
+          <div class="tech-specs__block">
+            <dt>Idiomas</dt>
+            <dd>Español (nativo). Inglés (B2).</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -120,11 +112,11 @@
           Tocá una tarjeta para leer la nota completa. Desde ahí podés volver al inicio del portafolio.
         </p>
 
-        <h3 class="notas-more-title">Mundial FIFA 2026</h3>
+        <h3 class="notas-more-title">Mundial de la FIFA 2026</h3>
         <div class="cards" data-reveal>
           <a class="card card--interactive card--media" href="nota-argentina-octavos-egipto.html">
             <span class="card__media">
-              <img src="assets/articles/hero-argentina.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+              <img src="assets/articles/hero-argentina-egipto.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
             <span class="card__body">
               <span class="card__meta">Octavos de final</span>
@@ -133,31 +125,9 @@
               <span class="card__cta">Leer más →</span>
             </span>
           </a>
-          <a class="card card--interactive card--media" href="nota-octavos-noruega-brasil.html">
+<a class="card card--interactive card--media" href="nota-octavos-colombia-suiza.html">
             <span class="card__media">
-              <img src="assets/articles/hero-celebration.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
-            </span>
-            <span class="card__body">
-              <span class="card__meta">Octavos de final</span>
-              <h3 class="card__title">Noruega hizo historia: eliminó a Brasil y protagonizó el mayor batacazo del Mundial</h3>
-              <span class="card__excerpt">El conjunto noruego derrotó 2-1 a Brasil con un doblete de Erling Haaland y se metió entre los ocho mejores del torneo.</span>
-              <span class="card__cta">Leer más →</span>
-            </span>
-          </a>
-          <a class="card card--interactive card--media" href="nota-portugal-espana-octavos.html">
-            <span class="card__media">
-              <img src="assets/articles/hero-action.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
-            </span>
-            <span class="card__body">
-              <span class="card__meta">Octavos de final</span>
-              <h3 class="card__title">España avanzó y bajó el telón de una era; el último Mundial de Cristiano terminó en octavos</h3>
-              <span class="card__excerpt">La Roja venció 1-0 a Portugal en un duelo de máxima tensión. La eliminación marcó, probablemente, la despedida mundialista de Cristiano Ronaldo.</span>
-              <span class="card__cta">Leer más →</span>
-            </span>
-          </a>
-          <a class="card card--interactive card--media" href="nota-octavos-colombia-suiza.html">
-            <span class="card__media">
-              <img src="assets/articles/hero-night.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+              <img src="assets/articles/hero-colombia-suiza.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
             <span class="card__body">
               <span class="card__meta">Octavos de final</span>
@@ -166,9 +136,31 @@
               <span class="card__cta">Leer más →</span>
             </span>
           </a>
+<a class="card card--interactive card--media" href="nota-portugal-espana-octavos.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-portugal-espana.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Octavos de final</span>
+              <h3 class="card__title">España avanzó y bajó el telón de una era; el último Mundial de Cristiano terminó en octavos</h3>
+              <span class="card__excerpt">La Roja venció 1-0 a Portugal en un duelo de máxima tensión. La eliminación marcó, probablemente, la despedida mundialista de Cristiano Ronaldo.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
+          </a>
+<a class="card card--interactive card--media" href="nota-octavos-noruega-brasil.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-noruega-brasil.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Octavos de final</span>
+              <h3 class="card__title">Noruega hizo historia: eliminó a Brasil y protagonizó el mayor batacazo del Mundial</h3>
+              <span class="card__excerpt">El conjunto noruego derrotó 2-1 a Brasil con un doblete de Erling Haaland y se metió entre los ocho mejores del torneo.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
+          </a>
           <a class="card card--interactive card--media" href="nota-octavos-francia-paraguay.html">
             <span class="card__media">
-              <img src="assets/articles/hero-crowd.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+              <img src="assets/articles/hero-paraguay-francia.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
             <span class="card__body">
               <span class="card__meta">Octavos de final</span>
@@ -177,20 +169,9 @@
               <span class="card__cta">Leer más →</span>
             </span>
           </a>
-          <a class="card card--interactive card--media" href="nota-paraguay-alemania-16avos.html">
-            <span class="card__media">
-              <img src="assets/articles/hero-night.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
-            </span>
-            <span class="card__body">
-              <span class="card__meta">Dieciseisavos de final</span>
-              <h3 class="card__title">Paraguay hizo historia: eliminó a Alemania por penales y jugará los octavos de final</h3>
-              <span class="card__excerpt">La selección guaraní empató 1-1 en los 120 minutos y se impuso 4-3 desde los doce pasos. Dejó en el camino a una de las potencias más ganadoras del fútbol mundial.</span>
-              <span class="card__cta">Leer más →</span>
-            </span>
-          </a>
           <a class="card card--interactive card--media" href="nota-argentina-16avos-cabo-verde.html">
             <span class="card__media">
-              <img src="assets/articles/hero-argentina.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+              <img src="assets/articles/hero-argentina-cabo-verde.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
             <span class="card__body">
               <span class="card__meta">Dieciseisavos de final</span>
@@ -199,9 +180,9 @@
               <span class="card__cta">Leer más →</span>
             </span>
           </a>
-          <a class="card card--interactive card--media" href="nota-noruega-16avos.html">
+<a class="card card--interactive card--media" href="nota-noruega-16avos.html">
             <span class="card__media">
-              <img src="assets/articles/hero-celebration.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+              <img src="assets/articles/hero-noruega-costa-marfil.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
             <span class="card__body">
               <span class="card__meta">Dieciseisavos de final</span>
@@ -210,9 +191,9 @@
               <span class="card__cta">Leer más →</span>
             </span>
           </a>
-          <a class="card card--interactive card--media" href="nota-francia-16avos-suecia.html">
+<a class="card card--interactive card--media" href="nota-francia-16avos-suecia.html">
             <span class="card__media">
-              <img src="assets/articles/hero-action.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+              <img src="assets/articles/hero-francia-suecia.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
             <span class="card__body">
               <span class="card__meta">Dieciseisavos de final</span>
@@ -221,9 +202,20 @@
               <span class="card__cta">Leer más →</span>
             </span>
           </a>
-          <a class="card card--interactive card--media" href="nota-uruguay-grupos-2026.html">
+<a class="card card--interactive card--media" href="nota-paraguay-alemania-16avos.html">
             <span class="card__media">
-              <img src="assets/articles/hero-crowd.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+              <img src="assets/articles/hero-paraguay-alemania.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Dieciseisavos de final</span>
+              <h3 class="card__title">Paraguay hizo historia: eliminó a Alemania por penales y jugará los octavos de final</h3>
+              <span class="card__excerpt">La selección guaraní empató 1-1 en los 120 minutos y se impuso 4-3 desde los doce pasos. Dejó en el camino a una de las potencias más ganadoras del fútbol mundial.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
+          </a>
+<a class="card card--interactive card--media" href="nota-uruguay-grupos-2026.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-uruguay.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
             <span class="card__body">
               <span class="card__meta">Fase de grupos</span>
@@ -232,12 +224,12 @@
               <span class="card__cta">Leer más →</span>
             </span>
           </a>
-          <a class="card card--interactive card--media" href="nota-legado-noruega-mundial.html">
+<a class="card card--interactive card--media" href="nota-legado-noruega-mundial.html">
             <span class="card__media">
-              <img src="assets/articles/hero-mundial.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+              <img src="assets/articles/hero-legado-noruega.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
             <span class="card__body">
-              <span class="card__meta">Mundial FIFA 2026</span>
+              <span class="card__meta">Mundial de la FIFA 2026</span>
               <h3 class="card__title">El legado noruego que hizo historia en el Mundial</h3>
               <span class="card__excerpt">Haaland, Sørloth y Thorstvedt compartieron cancha con Noruega 32 años después de que sus padres defendieran la misma camiseta en Estados Unidos 1994.</span>
               <span class="card__cta">Leer más →</span>
@@ -246,8 +238,30 @@
         </div>
 
         <h3 class="notas-more-title">Más notas</h3>
-        <div class="cards cards--duo" data-reveal>
-          <a class="card card--interactive card--media" href="nota-apertura-2026.html">
+        <div class="cards" data-reveal>
+          <a class="card card--interactive card--media" href="nota-atp-250-2026.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-atp-250.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">ATP 250</span>
+              <h3 class="card__title">La legión argentina vuelve a ser protagonista en Europa</h3>
+              <span class="card__excerpt">Con varios representantes avanzando en los ATP 250 de Bastad y Gstaad, el tenis argentino reafirma su protagonismo en la gira sobre polvo de ladrillo.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
+          </a>
+<a class="card card--interactive card--media" href="nota-sinner-wimbledon-2026.html">
+            <span class="card__media">
+              <img src="assets/articles/hero-sinner-wimbledon.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+            </span>
+            <span class="card__body">
+              <span class="card__meta">Wimbledon</span>
+              <h3 class="card__title">Sinner volvió a reinar en Londres y reafirmó su dominio en el circuito</h3>
+              <span class="card__excerpt">El italiano derrotó a Alexander Zverev por 6-7 (7), 7-6 (2), 6-3 y 6-4 para conquistar Wimbledon por segundo año consecutivo.</span>
+              <span class="card__cta">Leer más →</span>
+            </span>
+          </a>
+<a class="card card--interactive card--media" href="nota-apertura-2026.html">
             <span class="card__media">
               <img src="assets/articles/hero-local.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
@@ -258,7 +272,7 @@
               <span class="card__cta">Leer más →</span>
             </span>
           </a>
-          <a class="card card--interactive card--media" href="nota-river-sudamericana.html">
+<a class="card card--interactive card--media" href="nota-river-sudamericana.html">
             <span class="card__media">
               <img src="assets/articles/hero-river.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
             </span>
@@ -281,14 +295,30 @@
         </p>
         <div class="cards cards--hilos">
           <article class="card">
-            <span class="card__meta">Mundial FIFA 2026</span>
+            <span class="card__meta">Mundial de la FIFA 2026</span>
             <h3 class="card__title">Cambios de último minuto para la tanda de penales</h3>
             <p class="card__excerpt">
               En este Mundial 2026 hubo entrenadores que hicieron cambios a último minuto con un solo propósito: que participen en la tanda de penales. Te voy contando uno por uno, desde los 16avos hasta los octavos 👇🏻🧵
             </p>
             <a class="card__link" href="https://x.com/CamilaZara29028/status/2074856941830975650" rel="noopener noreferrer">Abrir en X →</a>
           </article>
-          <article class="card">
+<article class="card">
+            <span class="card__meta">Copa Sudamericana</span>
+            <h3 class="card__title">🔥 NOCHE DE COPA EN EL MONUMENTAL</h3>
+            <p class="card__excerpt">
+              River va por un triunfo clave ante RB Bragantino para quedar bien parado en el grupo y acercarse a la próxima fase. Previa y minuto a minuto en hilo.
+            </p>
+            <a class="card__link" href="https://x.com/i/status/2057233705089855506" rel="noopener noreferrer">Abrir en X →</a>
+          </article>
+<article class="card">
+            <span class="card__meta">Copa Libertadores</span>
+            <h3 class="card__title">🚨 HOY JUEGA LANÚS</h3>
+            <p class="card__excerpt">
+              El Granate visita a Liga de Quito por la Fecha 5 de la fase de grupos, en un partido clave para seguir con vida. Hilo con la previa y el minuto a minuto.
+            </p>
+            <a class="card__link" href="https://x.com/i/status/2057232259665596550" rel="noopener noreferrer">Abrir en X →</a>
+          </article>
+<article class="card">
             <span class="card__meta">UN PIQUE</span>
             <h3 class="card__title">Hoy en &quot;UN PIQUE&quot; 🎾🥎</h3>
             <p class="card__excerpt">
@@ -296,7 +326,7 @@
             </p>
             <a class="card__link" href="https://x.com/i/status/2044193856753672507" rel="noopener noreferrer">Abrir en X →</a>
           </article>
-          <article class="card">
+<article class="card">
             <span class="card__meta">Sudamericana</span>
             <h3 class="card__title">
               Me sumo con el partido ya en marcha: Racing le gana 2-1 a Independiente Petrolero al cierre del 1T en su debut por Sudamericana.
@@ -305,22 +335,6 @@
               Gol de Sosa, gol de Martirena y descuento de El Inde de penal sobre el final.
             </p>
             <a class="card__link" href="https://x.com/i/status/2041656807915913283" rel="noopener noreferrer">Abrir en X →</a>
-          </article>
-          <article class="card">
-            <span class="card__meta">Copa Libertadores</span>
-            <h3 class="card__title">🚨 HOY JUEGA LANÚS</h3>
-            <p class="card__excerpt">
-              El Granate visita a Liga de Quito por la Fecha 5 de la fase de grupos, en un partido clave para seguir con vida. Hilo con la previa y el minuto a minuto.
-            </p>
-            <a class="card__link" href="https://x.com/i/status/2057232259665596550" rel="noopener noreferrer">Abrir en X →</a>
-          </article>
-          <article class="card">
-            <span class="card__meta">Copa Sudamericana</span>
-            <h3 class="card__title">🔥 NOCHE DE COPA EN EL MONUMENTAL</h3>
-            <p class="card__excerpt">
-              River va por un triunfo clave ante RB Bragantino para quedar bien parado en el grupo y acercarse a la próxima fase. Previa y minuto a minuto en hilo.
-            </p>
-            <a class="card__link" href="https://x.com/i/status/2057233705089855506" rel="noopener noreferrer">Abrir en X →</a>
           </article>
         </div>
       </div>
@@ -375,11 +389,141 @@
           Reels y publicaciones de Instagram embebidas. Si un embed no carga, usá el enlace de cada una.
         </p>
         <div class="instagram-reels">
+          <article class="instagram-reel-card" data-ig-path="p/DavtbRkJB_1">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/DavtbRkJB_1/embed"
+                title="Publicación de Instagram 1"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/DavtbRkJB_1/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/Davp6lkpw2S">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/Davp6lkpw2S/embed"
+                title="Publicación de Instagram 2"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/Davp6lkpw2S/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/DavecqFJqJl">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/DavecqFJqJl/embed"
+                title="Publicación de Instagram 3"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/DavecqFJqJl/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/DavKHGqNHYz">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/DavKHGqNHYz/embed"
+                title="Publicación de Instagram 4"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/DavKHGqNHYz/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/Dau5_YdNco6">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/Dau5_YdNco6/embed"
+                title="Publicación de Instagram 5"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/Dau5_YdNco6/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/Dat5A8JNskm">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/Dat5A8JNskm/embed"
+                title="Publicación de Instagram 6"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/Dat5A8JNskm/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/DattpjaJU6L">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/DattpjaJU6L/embed"
+                title="Publicación de Instagram 7"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/DattpjaJU6L/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/DatWCCEp1os">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/DatWCCEp1os/embed"
+                title="Publicación de Instagram 8"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/DatWCCEp1os/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/DatQnnWpGmz">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/DatQnnWpGmz/embed"
+                title="Publicación de Instagram 9"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/DatQnnWpGmz/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
+          <article class="instagram-reel-card" data-ig-path="p/DatATvTpXzY">
+            <div class="instagram-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/p/DatATvTpXzY/embed"
+                title="Publicación de Instagram 10"
+                allowfullscreen
+                loading="lazy"
+                scrolling="no"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+            <a class="instagram-reel-link" href="https://www.instagram.com/p/DatATvTpXzY/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+          </article>
           <article class="instagram-reel-card" data-ig-path="p/DZ8nxgYpjKU">
             <div class="instagram-embed-wrap">
               <iframe
                 src="https://www.instagram.com/p/DZ8nxgYpjKU/embed"
-                title="Publicación de Instagram 2"
+                title="Publicación de Instagram 11"
                 allowfullscreen
                 loading="lazy"
                 scrolling="no"
@@ -388,10 +532,10 @@
             </div>
             <a class="instagram-reel-link" href="https://www.instagram.com/p/DZ8nxgYpjKU/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
           </article>
-          <article class="instagram-reel-card" data-ig-path="reel/DYN1DWRJLn6">
+          <article class="instagram-reel-card" data-ig-path="reel/DYitFb7NVU8">
             <div class="instagram-embed-wrap">
               <iframe
-                src="https://www.instagram.com/reel/DYN1DWRJLn6/embed"
+                src="https://www.instagram.com/reel/DYitFb7NVU8/embed"
                 title="Reel de Instagram 1"
                 allowfullscreen
                 loading="lazy"
@@ -399,7 +543,7 @@
                 referrerpolicy="strict-origin-when-cross-origin"
               ></iframe>
             </div>
-            <a class="instagram-reel-link" href="https://www.instagram.com/reel/DYN1DWRJLn6/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+            <a class="instagram-reel-link" href="https://www.instagram.com/reel/DYitFb7NVU8/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
           </article>
           <article class="instagram-reel-card" data-ig-path="reel/DYSqii3pB9S">
             <div class="instagram-embed-wrap">
@@ -414,10 +558,10 @@
             </div>
             <a class="instagram-reel-link" href="https://www.instagram.com/reel/DYSqii3pB9S/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
           </article>
-          <article class="instagram-reel-card" data-ig-path="reel/DYitFb7NVU8">
+          <article class="instagram-reel-card" data-ig-path="reel/DYN1DWRJLn6">
             <div class="instagram-embed-wrap">
               <iframe
-                src="https://www.instagram.com/reel/DYitFb7NVU8/embed"
+                src="https://www.instagram.com/reel/DYN1DWRJLn6/embed"
                 title="Reel de Instagram 3"
                 allowfullscreen
                 loading="lazy"
@@ -425,44 +569,9 @@
                 referrerpolicy="strict-origin-when-cross-origin"
               ></iframe>
             </div>
-            <a class="instagram-reel-link" href="https://www.instagram.com/reel/DYitFb7NVU8/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
+            <a class="instagram-reel-link" href="https://www.instagram.com/reel/DYN1DWRJLn6/" target="_blank" rel="noopener noreferrer">Abrir en Instagram →</a>
           </article>
         </div>
-      </div>
-    </section>
-
-    <section id="perfil-tecnico" class="section section--tint" data-reveal>
-      <div class="section__inner section__inner--wide">
-        <h2 class="section__title">Perfil técnico</h2>
-        <p class="section__intro">Formación y stack de trabajo; lo demás podés ajustarlo en <code>index.html</code>.</p>
-        <dl class="tech-specs">
-          <div class="tech-specs__block">
-            <dt>Formación</dt>
-            <dd>Licenciatura en Comunicación Social — orientación periodística (completá institución y año).</dd>
-          </div>
-          <div class="tech-specs__block">
-            <dt>Especialización</dt>
-            <dd>Periodismo deportivo; cobertura en vivo; entrevistas y perfiles.</dd>
-          </div>
-          <div class="tech-specs__block tech-specs__block--span-2">
-            <dt>Herramientas</dt>
-            <dd>
-              <ul class="tech-list">
-                <li>Google Docs + Word</li>
-                <li>Excel / Sheets</li>
-                <li>Google Search avanzado + Trends</li>
-                <li>Canva</li>
-                <li>CapCut</li>
-                <li>Paquete Adobe</li>
-                <li>Manejo profesional de redes</li>
-              </ul>
-            </dd>
-          </div>
-          <div class="tech-specs__block">
-            <dt>Idiomas</dt>
-            <dd>Español (nativo). Inglés (indicá nivel: B2, C1, etc.).</dd>
-          </div>
-        </dl>
       </div>
     </section>
   </main>

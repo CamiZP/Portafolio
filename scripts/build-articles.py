@@ -15,112 +15,141 @@ HERO = {
     "crowd": "assets/articles/hero-crowd.jpg",
     "local": "assets/articles/hero-local.jpg",
     "river": "assets/articles/hero-river.jpg",
+    "uruguay": "assets/articles/hero-uruguay.jpg",
+    "francia_suecia": "assets/articles/hero-francia-suecia.jpg",
+    "legado_noruega": "assets/articles/hero-legado-noruega.jpg",
+    "argentina_cabo_verde": "assets/articles/hero-argentina-cabo-verde.jpg",
+    "noruega_costa_marfil": "assets/articles/hero-noruega-costa-marfil.jpg",
+    "paraguay_alemania": "assets/articles/hero-paraguay-alemania.jpg",
+    "paraguay_francia": "assets/articles/hero-paraguay-francia.jpg",
+    "colombia_suiza": "assets/articles/hero-colombia-suiza.jpg",
+    "portugal_espana": "assets/articles/hero-portugal-espana.jpg",
+    "noruega_brasil": "assets/articles/hero-noruega-brasil.jpg",
+    "argentina_egipto": "assets/articles/hero-argentina-egipto.jpg",
+    "sinner_wimbledon": "assets/articles/hero-sinner-wimbledon.jpg",
+    "atp_250": "assets/articles/hero-atp-250.jpg",
 }
 
 CATALOG = [
     {
         "slug": "river-sudamericana",
-        "date": "2026-04-06",
-        "date_label": "6 de abril de 2026",
+        "date": "2026-04-07",
+        "date_label": "7 de abril de 2026",
         "hero": HERO["river"],
-        "hero_alt": "Estadio de fútbol visto desde las tribunas",
+        "hero_alt": "Jugador de River disputando la pelota en un partido oficial",
         "card_meta": "Copa Sudamericana",
     },
     {
         "slug": "apertura-2026",
-        "date": "2026-04-12",
-        "date_label": "12 de abril de 2026",
+        "date": "2026-05-19",
+        "date_label": "19 de mayo de 2026",
         "hero": HERO["local"],
-        "hero_alt": "Cancha de fútbol argentino lista para el partido",
+        "hero_alt": "El árbitro Yael Falcón Pérez observa una jugada entre Belgrano y River",
         "card_meta": "Torneo Apertura 2026",
     },
     {
         "slug": "legado-noruega-mundial",
         "date": "2026-06-16",
         "date_label": "16 de junio de 2026",
-        "hero": HERO["mundial"],
-        "hero_alt": "Vista aérea de un estadio de fútbol antes del partido",
-        "card_meta": "Mundial FIFA 2026",
+        "hero": HERO["legado_noruega"],
+        "hero_alt": "Generaciones noruegas: padres e hijos que vistieron la camiseta nacional en Mundiales",
+        "card_meta": "Mundial de la FIFA 2026",
     },
     {
         "slug": "uruguay-grupos-2026",
         "date": "2026-06-26",
         "date_label": "26 de junio de 2026",
-        "hero": HERO["crowd"],
-        "hero_alt": "Hinchas en las tribunas durante un partido de Copa del Mundo",
+        "hero": HERO["uruguay"],
+        "hero_alt": "Jugadores de Uruguay abatidos tras la eliminación en la fase de grupos",
         "card_meta": "Fase de grupos",
     },
     {
         "slug": "paraguay-alemania-16avos",
         "date": "2026-06-29",
         "date_label": "29 de junio de 2026",
-        "hero": HERO["penales"],
-        "hero_alt": "Estadio iluminado en un partido de fútbol decisivo",
+        "hero": HERO["paraguay_alemania"],
+        "hero_alt": "Celebración de Paraguay tras eliminar a Alemania por penales",
         "card_meta": "Dieciseisavos de final",
     },
     {
         "slug": "noruega-16avos",
         "date": "2026-06-30",
         "date_label": "30 de junio de 2026",
-        "hero": HERO["celebration"],
-        "hero_alt": "Celebración de un equipo tras una victoria importante",
+        "hero": HERO["noruega_costa_marfil"],
+        "hero_alt": "Jugadores de Noruega y Costa de Marfil en plena disputa durante el partido",
         "card_meta": "Dieciseisavos de final",
     },
     {
         "slug": "francia-16avos-suecia",
         "date": "2026-06-30",
         "date_label": "30 de junio de 2026",
-        "hero": HERO["action"],
-        "hero_alt": "Pelota en el césped de un estadio durante un partido",
+        "hero": HERO["francia_suecia"],
+        "hero_alt": "Jugadores de Francia y Suecia disputando la pelota en dieciseisavos de final",
         "card_meta": "Dieciseisavos de final",
     },
     {
         "slug": "argentina-16avos-cabo-verde",
-        "date": "2026-07-03",
-        "date_label": "3 de julio de 2026",
-        "hero": HERO["argentina"],
-        "hero_alt": "Jugadores celebrando un gol en partido internacional",
+        "date": "2026-07-04",
+        "date_label": "4 de julio de 2026",
+        "hero": HERO["argentina_cabo_verde"],
+        "hero_alt": "Messi define ante el arquero en el partido de Argentina ante Cabo Verde",
         "card_meta": "Dieciseisavos de final",
     },
     {
         "slug": "octavos-francia-paraguay",
         "date": "2026-07-04",
         "date_label": "4 de julio de 2026",
-        "hero": HERO["crowd"],
-        "hero_alt": "Hinchas en las tribunas durante un partido internacional",
+        "hero": HERO["paraguay_francia"],
+        "hero_alt": "Imagen del partido entre Paraguay y Francia en octavos de final",
         "card_meta": "Octavos de final",
     },
     {
         "slug": "octavos-noruega-brasil",
         "date": "2026-07-05",
         "date_label": "5 de julio de 2026",
-        "hero": HERO["celebration"],
-        "hero_alt": "Momento de euforia en un partido de Copa del Mundo",
+        "hero": HERO["noruega_brasil"],
+        "hero_alt": "Jugadores de Brasil desolados tras la eliminación ante Noruega",
         "card_meta": "Octavos de final",
     },
     {
         "slug": "portugal-espana-octavos",
         "date": "2026-07-06",
         "date_label": "6 de julio de 2026",
-        "hero": HERO["action"],
-        "hero_alt": "Detalle de la pelota sobre el césped en un estadio",
+        "hero": HERO["portugal_espana"],
+        "hero_alt": "Cristiano Ronaldo tras la eliminación de Portugal ante España en octavos",
         "card_meta": "Octavos de final",
     },
     {
         "slug": "argentina-octavos-egipto",
         "date": "2026-07-07",
         "date_label": "7 de julio de 2026",
-        "hero": HERO["argentina"],
-        "hero_alt": "Jugadores en plena acción durante un partido de fútbol",
+        "hero": HERO["argentina_egipto"],
+        "hero_alt": "Messi saluda al capitán de Egipto antes del partido de octavos",
         "card_meta": "Octavos de final",
     },
     {
         "slug": "octavos-colombia-suiza",
         "date": "2026-07-07",
         "date_label": "7 de julio de 2026",
-        "hero": HERO["penales"],
-        "hero_alt": "Estadio iluminado en un partido nocturno de fútbol",
+        "hero": HERO["colombia_suiza"],
+        "hero_alt": "Jugadores de Suiza celebran mientras Colombia queda eliminada en octavos",
         "card_meta": "Octavos de final",
+    },
+    {
+        "slug": "sinner-wimbledon-2026",
+        "date": "2026-07-13",
+        "date_label": "13 de julio de 2026",
+        "hero": HERO["sinner_wimbledon"],
+        "hero_alt": "Jannik Sinner con el trofeo de campeón de Wimbledon",
+        "card_meta": "Wimbledon",
+    },
+    {
+        "slug": "atp-250-2026",
+        "date": "2026-07-14",
+        "date_label": "14 de julio de 2026",
+        "hero": HERO["atp_250"],
+        "hero_alt": "Cancha de polvo de ladrillo durante un torneo ATP 250",
+        "card_meta": "ATP 250",
     },
 ]
 
@@ -233,6 +262,9 @@ def render_page(item: dict, prev_item, next_item, related: list) -> str:
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="description" content="{desc}" />
   <title>{title} | Camila Zarate</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -301,8 +333,8 @@ def render_page(item: dict, prev_item, next_item, related: list) -> str:
           <div class="article-author-bio__copy">
             <p class="article-author-bio__name">Camila Zarate</p>
             <p class="article-author-bio__role">Periodista deportiva</p>
-            <p class="article-author-bio__text">Coberturas, crónicas y relatos desde el juego. Texto con rigor, contexto y mirada humana.</p>
-            <a class="article-author-bio__link" href="index.html#sobre">Ver perfil →</a>
+            <p class="article-author-bio__text">Coberturas, crónicas y relatos desde el juego.</p>
+            <a class="article-author-bio__link" href="index.html#perfil-tecnico">Ver perfil →</a>
           </div>
         </aside>
       </article>
