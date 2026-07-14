@@ -28,6 +28,7 @@ HERO = {
     "argentina_egipto": "assets/articles/hero-argentina-egipto.jpg",
     "sinner_wimbledon": "assets/articles/hero-sinner-wimbledon.jpg",
     "atp_250": "assets/articles/hero-atp-250.jpg",
+    "formula1": "assets/articles/hero-formula1.jpg",
 }
 
 CATALOG = [
@@ -150,6 +151,14 @@ CATALOG = [
         "hero": HERO["atp_250"],
         "hero_alt": "Cancha de polvo de ladrillo durante un torneo ATP 250",
         "card_meta": "ATP 250",
+    },
+    {
+        "slug": "formula1-belgica-2026",
+        "date": "2026-07-14",
+        "date_label": "14 de julio de 2026",
+        "hero": HERO["formula1"],
+        "hero_alt": "Autos de Fórmula 1 en el circuito de Spa-Francorchamps",
+        "card_meta": "Fórmula 1",
     },
 ]
 
