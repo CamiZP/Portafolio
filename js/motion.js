@@ -39,10 +39,21 @@
         observer.unobserve(entry.target);
       });
     },
-    { rootMargin: "0px 0px -8% 0px", threshold: 0.12 }
+    { rootMargin: "0px 0px 12% 0px", threshold: 0.01 }
   );
 
   reveals.forEach(function (el) {
     observer.observe(el);
+  });
+
+  /* Por si ya están en pantalla al cargar */
+  requestAnimationFrame(function () {
+    reveals.forEach(function (el) {
+      var rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.95 && rect.bottom > 0) {
+        el.classList.add("is-revealed");
+        observer.unobserve(el);
+      }
+    });
   });
 })();
