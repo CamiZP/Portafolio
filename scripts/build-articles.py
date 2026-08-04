@@ -29,6 +29,7 @@ HERO = {
     "sinner_wimbledon": "assets/articles/hero-sinner-wimbledon.jpg",
     "atp_250": "assets/articles/hero-atp-250.jpg",
     "formula1": "assets/articles/hero-formula1.jpg",
+    "tigre_belgrano": "assets/articles/hero-tigre-belgrano.jpg",
 }
 
 CATALOG = [
@@ -159,6 +160,14 @@ CATALOG = [
         "hero": HERO["formula1"],
         "hero_alt": "Autos de Fórmula 1 en el circuito de Spa-Francorchamps",
         "card_meta": "Fórmula 1",
+    },
+    {
+        "slug": "tigre-belgrano-clausura",
+        "date": "2026-08-04",
+        "date_label": "4 de agosto de 2026",
+        "hero": HERO["tigre_belgrano"],
+        "hero_alt": "Escudos de Tigre y Belgrano frente a la Liga Profesional de Fútbol",
+        "card_meta": "Torneo Clausura",
     },
 ]
 
